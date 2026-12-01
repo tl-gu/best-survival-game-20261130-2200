@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Isle — a castaway survival game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p id="hint">WASD move · Click / Space gather &amp; fight · E eat · 1/2/3 build · P pause · M mute</p>
+</div>
+<script type="module">
+  import { startGame } from './src/main.js';
+  startGame(document.getElementById('game'));
+</script>
+</body>
+</html>

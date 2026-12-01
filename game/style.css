@@ -1,0 +1,35 @@
+/* Ember Isle — page chrome around the canvas. The game itself is the canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #101a14;
+  height: 100%;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#wrap {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #0a1410;
+  border: 3px solid #2c4a34;
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  image-rendering: auto;
+  cursor: crosshair;
+}
+#hint {
+  margin: 0;
+  color: #9db8a4;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
